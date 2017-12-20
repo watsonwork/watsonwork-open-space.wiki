@@ -1,6 +1,6 @@
 1.  Create a user-provided service with your Watson Work Services app credentials:
     ```
-    cf uups ww-open-space-creds -p '{
+    cf cups ww-open-space-creds -p '{
         "APP_ID": "<app ID>",
         "APP_SECRET": "<app secret>"
     }'
